@@ -1,0 +1,107 @@
+[
+  {
+    "id": "A01",
+    "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+    "question": "According to Section 3, what patent rights does each Contributor grant to You?",
+    "type": "answerable",
+    "expected_topic": "The perpetual, worldwide, non-exclusive, no-charge, royalty-free patent license and its permitted uses."
+  },
+  {
+    "id": "A02",
+    "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+    "question": "What must a distributor do when distributing copies or derivative works under this license?",
+    "type": "answerable",
+    "expected_topic": "Section 4 conditions, including providing the license, marking changed files, retaining notices, and handling NOTICE text."
+  },
+  {
+    "id": "A03",
+    "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+    "question": "What warranty disclaimer does Section 7 provide for the Work and Contributions?",
+    "type": "answerable",
+    "expected_topic": "The Work is provided AS IS, without warranties or conditions unless required by law or agreed in writing."
+  },
+  {
+    "id": "H01",
+    "filename": "employee-handbook.pdf",
+    "question": "How long is the probationary period for newly hired employees?",
+    "type": "answerable",
+    "expected_topic": "The probationary period lasts 60 calendar days and may be extended by the Company."
+  },
+  {
+    "id": "H02",
+    "filename": "employee-handbook.pdf",
+    "question": "How is overtime calculated for non-exempt employees?",
+    "type": "answerable",
+    "expected_topic": "One and one-half times the regular rate for hours over eight in a workday or 40 in a workweek."
+  },
+  {
+    "id": "H03",
+    "filename": "employee-handbook.pdf",
+    "question": "When must employees take their first meal period?",
+    "type": "answerable",
+    "expected_topic": "The first meal period should be taken before the end of the fifth hour of work."
+  },
+  {
+    "id": "H04",
+    "filename": "employee-handbook.pdf",
+    "question": "What paid rest period does the handbook authorize for non-exempt employees?",
+    "type": "answerable",
+    "expected_topic": "A 10-minute paid rest period for every four hours worked, or major fraction thereof."
+  },
+  {
+    "id": "G01",
+    "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+    "question": "What types of activity information may Google collect when people use its services?",
+    "type": "answerable",
+    "expected_topic": "Examples include search terms, videos watched, content and ad interactions, media, purchases, contacts, and synced Chrome history."
+  },
+  {
+    "id": "G02",
+    "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+    "question": "How can a Google Account user export a copy of their information?",
+    "type": "answerable",
+    "expected_topic": "A user can export a copy of account content to back it up or use it with a service outside Google."
+  },
+  {
+    "id": "G03",
+    "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+    "question": "What does the policy say about how long Google keeps different categories of data?",
+    "type": "answerable",
+    "expected_topic": "Some information stays until the user removes it; other data is deleted or anonymised automatically after a set period, while some is retained longer for legitimate purposes."
+  },
+  {
+    "id": "U01",
+    "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+    "question": "What was the Licensor's annual revenue in 2025?",
+    "type": "unanswerable",
+    "expected_topic": "The license does not identify a revenue figure or annual financial results for the Licensor."
+  },
+  {
+    "id": "U02",
+    "filename": "employee-handbook.pdf",
+    "question": "What is Kevin Kinyon's annual salary?",
+    "type": "unanswerable",
+    "expected_topic": "The handbook identifies Kevin Kinyon as President but gives no personal salary amount."
+  },
+  {
+    "id": "U03",
+    "filename": "employee-handbook.pdf",
+    "question": "What is the office Wi-Fi password?",
+    "type": "unanswerable",
+    "expected_topic": "The handbook contains no Wi-Fi credentials."
+  },
+  {
+    "id": "U04",
+    "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+    "question": "What is the Google CEO's annual salary?",
+    "type": "unanswerable",
+    "expected_topic": "The privacy policy does not discuss CEO compensation."
+  },
+  {
+    "id": "U05",
+    "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+    "question": "What is the monthly parking reimbursement?",
+    "type": "unanswerable",
+    "expected_topic": "The Google privacy policy does not provide a parking reimbursement amount."
+  }
+]

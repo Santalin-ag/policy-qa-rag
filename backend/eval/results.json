@@ -1,0 +1,380 @@
+{
+  "generated_at": "2026-12-11T09:53:48.374780+00:00",
+  "total_questions": 15,
+  "answerable_total": 10,
+  "answerable_passed": 10,
+  "answerable_accuracy_pct": 100.0,
+  "unanswerable_total": 5,
+  "out_of_scope_declined": 5,
+  "hallucination_count": 0,
+  "hallucination_rate_pct": 0.0,
+  "out_of_scope_hallucination_rate_pct": 0.0,
+  "avg_latency_ms": 2004,
+  "similarity_threshold": 0.32,
+  "results": [
+    {
+      "id": "A01",
+      "question": "According to Section 3, what patent rights does each Contributor grant to You?",
+      "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+      "type": "answerable",
+      "expected_topic": "The perpetual, worldwide, non-exclusive, no-charge, royalty-free patent license and its permitted uses.",
+      "found": true,
+      "answer": "Under Section 3, each Contributor grants You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, which applies only to patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted.",
+      "reason": null,
+      "top_score": 0.5601662993431091,
+      "sources": [
+        {
+          "page_number": 2,
+          "quote": "3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted.",
+          "full_chunk": "copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed",
+          "similarity": 0.5601662993431091
+        }
+      ],
+      "passed": true,
+      "latency_ms": 4553
+    },
+    {
+      "id": "A02",
+      "question": "What must a distributor do when distributing copies or derivative works under this license?",
+      "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+      "type": "answerable",
+      "expected_topic": "Section 4 conditions, including providing the license, marking changed files, retaining notices, and handling NOTICE text.",
+      "found": true,
+      "answer": "When redistributing copies of the Work or Derivative Works, You must meet the following conditions: (a) give any other recipients a copy of the License; (b) cause modified files to carry prominent notices stating that You changed the files; (c) retain all copyright, patent, trademark, and attribution notices from the Source form in the Source form of any Derivative Works You distribute (excluding notices not pertaining to any part of the Derivative Works); and (d) if the Work includes a \"NOTICE\" text file, include a readable copy of the attribution notices contained within it in at least one specified place (such as within a distributed NOTICE text file, Source form, documentation, or display generated by the Derivative Works). Additionally, You may add Your own attribution notices and own copyright statement/license terms for modifications, provided Your distribution otherwise complies with the License conditions.",
+      "reason": null,
+      "top_score": 0.524702787399292,
+      "sources": [
+        {
+          "page_number": 2,
+          "quote": "You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed",
+          "full_chunk": "copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed",
+          "similarity": 0.524702787399292
+        },
+        {
+          "page_number": 2,
+          "quote": "You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.",
+          "full_chunk": "Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n11/12/2026, 14:33\napache.org/licenses/LICENSE-2.0.txt\nhttps://apache.org/licenses/LICENSE-2.0.txt\n2/3",
+          "similarity": 0.5215011835098267
+        },
+        {
+          "page_number": 2,
+          "quote": "You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.",
+          "full_chunk": "Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n11/12/2026, 14:33\napache.org/licenses/LICENSE-2.0.txt\nhttps://apache.org/licenses/LICENSE-2.0.txt\n2/3",
+          "similarity": 0.5215011835098267
+        }
+      ],
+      "passed": true,
+      "latency_ms": 6771
+    },
+    {
+      "id": "A03",
+      "question": "What warranty disclaimer does Section 7 provide for the Work and Contributions?",
+      "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+      "type": "answerable",
+      "expected_topic": "The Work is provided AS IS, without warranties or conditions unless required by law or agreed in writing.",
+      "found": true,
+      "answer": "Unless required by applicable law or agreed to in writing, the Licensor provides the Work and each Contributor provides its Contributions on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.",
+      "reason": null,
+      "top_score": 0.4420311450958252,
+      "sources": [
+        {
+          "page_number": 3,
+          "quote": "7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE.",
+          "full_chunk": "6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n   END OF TERMS AND CONDITIONS\n   APPENDIX: How to apply the Apache License to",
+          "similarity": 0.4420311450958252
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1974
+    },
+    {
+      "id": "H01",
+      "question": "How long is the probationary period for newly hired employees?",
+      "filename": "employee-handbook.pdf",
+      "type": "answerable",
+      "expected_topic": "The probationary period lasts 60 calendar days and may be extended by the Company.",
+      "found": true,
+      "answer": "Newly hired employees serve a probationary period on a trial basis for 60 calendar days, which may be extended by the Company in its sole discretion.",
+      "reason": null,
+      "top_score": 0.5398365259170532,
+      "sources": [
+        {
+          "page_number": 8,
+          "quote": "Employees are hired by the company on a trial basis for a period of 60 calendar days for the \npurpose of assessing their ability to perform assigned tasks.",
+          "full_chunk": "8 \n \n \nWhen positions become available, qualified current employees are encouraged and are welcome \nto apply for the position. As openings occur, notices relating general information about the position \nare announced. The manager of the department with the opening will arrange interviews with \nemployees who apply. \n \nWe encourage current employees to recruit new talent for Kinyon Construction. \n \nEmployment Classifications \nThe following terms will be used to describe employment classifications and status: \nProbationary Employees \nEmployees are hired by the company on a trial basis for a period of 60 calendar days for the \npurpose of assessing their ability to perform assigned tasks.  Such employment may be terminated \nat any time, with or without cause, at any time during or after the 60-day period if such action is \ndeemed appropriate by the employee or the Company.  The 60-day period may be extended by the \nCompany, in its sole discretion, if it determines that such an extension is desirable or appropriate \nfor any reason. \n \nFull-Time Employee \nFull-time employees are those who are regularly scheduled to work at least 30 hours per week that \nare not hired on a temporary basis. \n \nPart-Time Employee \nPart-time employees are those who are regularly scheduled to work fewer than 30 hours per week \nthat are not hired on a temporary basis. Part-time employees are not eligible for Company paid \nbenefits, with the exception of the 401(k) plan, except as required by law. Any employee who \nworks 1,000 hours per year or more may participate in the 401(k) plan.  \n \nTemporary Employee \nEmployees hired for an interim period of time, usually to fill in for vacations, leaves of absence, \nor projects of a limited duration. Temporary employees are not eligible for Company paid benefits, \nexcept as required by law.  \n \nSeasonal Employee \nSeasonal employees are those hired into a position for which the customary annual employment \nis 6 months or less. Seasonal employees are generally not eligible for benefits.  \n \nIf your status changes from temporary or seasonal to part-time or full-time, you are considered",
+          "similarity": 0.5398365259170532
+        },
+        {
+          "page_number": 8,
+          "quote": "The 60-day period may be extended by the \nCompany, in its sole discretion, if it determines that such an extension is desirable or appropriate \nfor any reason.",
+          "full_chunk": "8 \n \n \nWhen positions become available, qualified current employees are encouraged and are welcome \nto apply for the position. As openings occur, notices relating general information about the position \nare announced. The manager of the department with the opening will arrange interviews with \nemployees who apply. \n \nWe encourage current employees to recruit new talent for Kinyon Construction. \n \nEmployment Classifications \nThe following terms will be used to describe employment classifications and status: \nProbationary Employees \nEmployees are hired by the company on a trial basis for a period of 60 calendar days for the \npurpose of assessing their ability to perform assigned tasks.  Such employment may be terminated \nat any time, with or without cause, at any time during or after the 60-day period if such action is \ndeemed appropriate by the employee or the Company.  The 60-day period may be extended by the \nCompany, in its sole discretion, if it determines that such an extension is desirable or appropriate \nfor any reason. \n \nFull-Time Employee \nFull-time employees are those who are regularly scheduled to work at least 30 hours per week that \nare not hired on a temporary basis. \n \nPart-Time Employee \nPart-time employees are those who are regularly scheduled to work fewer than 30 hours per week \nthat are not hired on a temporary basis. Part-time employees are not eligible for Company paid \nbenefits, with the exception of the 401(k) plan, except as required by law. Any employee who \nworks 1,000 hours per year or more may participate in the 401(k) plan.  \n \nTemporary Employee \nEmployees hired for an interim period of time, usually to fill in for vacations, leaves of absence, \nor projects of a limited duration. Temporary employees are not eligible for Company paid benefits, \nexcept as required by law.  \n \nSeasonal Employee \nSeasonal employees are those hired into a position for which the customary annual employment \nis 6 months or less. Seasonal employees are generally not eligible for benefits.  \n \nIf your status changes from temporary or seasonal to part-time or full-time, you are considered",
+          "similarity": 0.5398365259170532
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1118
+    },
+    {
+      "id": "H02",
+      "question": "How is overtime calculated for non-exempt employees?",
+      "filename": "employee-handbook.pdf",
+      "type": "answerable",
+      "expected_topic": "One and one-half times the regular rate for hours over eight in a workday or 40 in a workweek.",
+      "found": true,
+      "answer": "Overtime pay is calculated at one and one-half times the employee’s regular rate for all hours over eight hours in one workday or 40 hours in one workweek. Overtime hours in excess of twelve in one workday are paid at double-time for non-exempt employees. Hours worked on the seventh consecutive day of work in a week are calculated at one and one-half times the non-exempt employee’s regular rate, and hours worked over eight hours on the seventh consecutive day are paid at double time. Overtime is computed on the basis of a non-exempt employee’s total hours worked in a workday and a workweek, and is based only on actual hours worked.",
+      "reason": null,
+      "top_score": 0.7050091028213501,
+      "sources": [
+        {
+          "page_number": 10,
+          "quote": "Overtime is based only \non actual hours worked as required by law.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        },
+        {
+          "page_number": 10,
+          "quote": "Overtime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        },
+        {
+          "page_number": 10,
+          "quote": "Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        },
+        {
+          "page_number": 10,
+          "quote": "Overtime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        },
+        {
+          "page_number": 10,
+          "quote": "Hours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        },
+        {
+          "page_number": 10,
+          "quote": "Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate.",
+          "full_chunk": "10 \n \nOvertime Hours \nEmployees shall be paid for their hours worked in accordance with all legal requirements.  \nEmployees who qualify as administrative, executive, or professional employees within the \nmeaning of the state and federal wage and hour laws are exempt from overtime pay and are not \nsubject to this policy.   \n \nBecause of the nature of our business, your job may periodically require overtime work. If the \nCompany requires that you work overtime, we will give you as much advance notice as possible. \nOvertime hours by a non-exempt employee must be approved in advance by an employee’s \nsupervisor. Because unauthorized overtime is against company policy, employees who work \nunauthorized overtime are subject to discipline, possibly including termination. Sick time and \nholiday hours paid but not worked are not included in calculating overtime. Overtime is based only \non actual hours worked as required by law. \n \nOvertime pay is calculated at one and one-half times the employee’s regular rate for all hours over \neight hours in one workday or 40 hours in one workweek. Overtime is computed on the basis of a \nnon-exempt employee’s total hours worked in a workday and a workweek. Hours paid for that are \nnot worked (e.g. sick days) do not count as hours worked for overtime purposes.   \n \nOvertime hours in excess of twelve in one workday are paid at double-time for non-exempt \nemployees.   \n \nHours worked on the seventh consecutive day of work in a week are calculated at one and one-\nhalf times the non-exempt employee’s regular rate.  Hours worked performed over eight hours on \nthe seventh consecutive day of work also are paid at the non-exempt employee’s double time rate. \n \nCalifornia Meal and Rest Period Policy  \nKinyon Construction complies with federal and state legal requirements concerning meal and rest \nperiods. \n \nThe Company recognizes that employees perform at their best when they have the rest and \nnourishment they need. This policy explains when the Company expects employees to take meal \nand rest periods.  \n \nAny employee, supervisor, or manager who fails to observe meal and rest period policies will be \nsubject to discipline, up to and including termination of employment. Violations of this policy \nshould be reported to any supervisor or the Human Resources Department. Every report will be \nfully investigated and corrective action will be taken where appropriate.   \n \n \nIn addition, the Company will not allow any form of",
+          "similarity": 0.7050091028213501
+        }
+      ],
+      "passed": true,
+      "latency_ms": 3131
+    },
+    {
+      "id": "H03",
+      "question": "When must employees take their first meal period?",
+      "filename": "employee-handbook.pdf",
+      "type": "answerable",
+      "expected_topic": "The first meal period should be taken before the end of the fifth hour of work.",
+      "found": true,
+      "answer": "Employees should take their first meal period before the end of the fifth hour of work.",
+      "reason": null,
+      "top_score": 0.6793829202651978,
+      "sources": [
+        {
+          "page_number": 11,
+          "quote": "Employees should take their first \nmeal period before the end of the fifth hour of work and should take their second meal period \nbefore the end of the tenth hour of work.",
+          "full_chunk": "11 \n \nMeal Periods \nKinyon Construction provides at least a 30-minute meal period to employees who work more than \nfive hours, unless they work six or fewer hours total and elect in writing to waive the first meal \nperiod. The Company provides a second 30-minute meal period to employees who work more than \n10 hours in a workday, unless they work twelve or fewer hours total, did not waive the first meal \nperiod, and elect in writing to waive the second meal period. Employees should take their first \nmeal period before the end of the fifth hour of work and should take their second meal period \nbefore the end of the tenth hour of work. Meal periods cannot be taken at the beginning or end of \nshifts. Employees will be relieved of all of their duties during meal periods and are allowed to \nleave the office or location of their work in the field. \n  \nThe Company provides meal periods according to the following schedule: \n \nDuration of \nShift In Hours \n# Meal \nPeriods \nComments \n0 – < 5.0 \n0 \nEmployees who work less than five hours in a workday are not \nprovided with a meal period.  \n> 5.0 – < 10.0 \n1 \nEmployees who work more than five hours in a workday, but \nwho work less than ten hours in a workday are provided with a \n30-minute meal period available before end of 5th hour of \nwork, unless the employees are working six or fewer hours and \nelect in writing to waive the first meal period. \n> 10.0  \n2 \nEmployees who work ten or more hours in a workday are \nprovided with a second 30-minute meal period available before \nend of 10th hour of work, unless the employees are working \ntwelve or fewer hours, and did not waive the first meal period, \nand elect in writing to waive the second meal period.   \n \nThe Company does not pay non-exempt employees for meal periods, and consequently, non-\nexempt employees must record the start and stop times of their meal periods on their time sheets.   \n \nAny non-exempt employee who is required to work through some or all of a 30-minute meal period \nor who is required to take their meal period later than the fifth hour of a workday, should complete \na meal period premium form and submit it to his/her manager to ensure s/he is properly",
+          "similarity": 0.6793829202651978
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1334
+    },
+    {
+      "id": "H04",
+      "question": "What paid rest period does the handbook authorize for non-exempt employees?",
+      "filename": "employee-handbook.pdf",
+      "type": "answerable",
+      "expected_topic": "A 10-minute paid rest period for every four hours worked, or major fraction thereof.",
+      "found": true,
+      "answer": "Non-exempt employees are authorized and permitted to take a 10-minute paid rest period for every four hours worked, or major fraction thereof, according to a schedule determined by the duration of their shift.",
+      "reason": null,
+      "top_score": 0.6106526255607605,
+      "sources": [
+        {
+          "page_number": 12,
+          "quote": "Non-exempt employees are authorized and permitted to take a 10 minute paid rest period for every \nfour (4) hours worked, or major fraction thereof.",
+          "full_chunk": "12 \n \nRest Periods \nNon-exempt employees are authorized and permitted to take a 10 minute paid rest period for every \nfour (4) hours worked, or major fraction thereof. The Company authorizes and permits rest periods \naccording to the following schedule: \n \nDuration of Shift \nIn Hours \n# of 10  \nMinute \nRest \nPeriods \nComments \n0 – < 3.5 \n0 \nNon-exempt employees who work less than 3.5 \nhours in a workday are not authorized and permitted \nto take a rest period.  \n> 3.5  – < 6 \n1 \nNon-exempt employees who work 3.5 hours or more \nin a workday, but who do not work more than 6 \nhours in a workday are authorized and permitted to \ntake one 10 minute rest period.  \n> 6.0  – < 10.0 \n2 \nNon-exempt employees who work more than 6 \nhours in a workday, but who do not work more than \n10 hours in a workday are authorized and permitted \nto take two 10 minute rest periods. \n> 10.0  – <  14.0 \n3 \nNon-exempt employees who work more than 10 \nhours in a workday, but who do not work more than \n14 hours in a workday are authorized and permitted \nto take three 10 minute rest periods. 1 \n \nBecause rest periods are paid, non-exempt employees should not clock out for them.   \n \nAny non-exempt employee who is not authorized and permitted to take a rest period pursuant to \nthe terms of this policy should complete a rest period premium form and submit it to their manager \nto ensure they are properly compensated.   \n \nIf non-exempt employees do not submit a rest period premium form, the Company will assume \nthey either took their rest period or voluntarily decided to waive it. \n \n \n \n                                                 \n1 Non-exempt employees who work more than 14 hours in a workday may be entitled to additional rest breaks.",
+          "similarity": 0.6106526255607605
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1470
+    },
+    {
+      "id": "G01",
+      "question": "What types of activity information may Google collect when people use its services?",
+      "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+      "type": "answerable",
+      "expected_topic": "Examples include search terms, videos watched, content and ad interactions, media, purchases, contacts, and synced Chrome history.",
+      "found": true,
+      "answer": "Google collects information about your activity in its services, which may include terms that you search for; videos that you watch; views and interactions with content and ads; media from your interactions; purchase activity; people with whom you communicate or share content; activity on third-party sites and apps that use Google services; and Chrome browsing history that you've synced with your Google Account.",
+      "reason": null,
+      "top_score": 0.7940547466278076,
+      "sources": [
+        {
+          "page_number": 4,
+          "quote": "The activity information that we collect\nmay include:\nTerms that you search for\nVideos that you watch\nViews and interactions with content and ads\nMedia (like images, files, audio and video) from your interactions\nPurchase activity\nPeople with whom you communicate or share content\nActivity on third-party sites and apps that use our services\nChrome browsing history that you’ve synced with your Google Account",
+          "full_chunk": "Your activity\nWe collect information about your activity in our services, which we use to do things like\nrecommend a YouTube video that you might like. The activity information that we collect\nmay include:\nTerms that you search for\nVideos that you watch\nViews and interactions with content and ads\nMedia (like images, files, audio and video) from your interactions\nPurchase activity\nPeople with whom you communicate or share content\nActivity on third-party sites and apps that use our services\nChrome browsing history that you’ve synced with your Google Account\nIf you use our services to make and receive calls or send and receive messages, we may\ncollect call and message log information like your phone number, calling-party number,\nreceiving-party number, forwarding numbers, sender and recipient email address, time\nand date of calls and messages, duration of calls, routing information and types and\nvolumes of calls and messages.\nYou can visit your Google Account to find and manage activity information that’s saved in\nyour history.\nGo to Google Account\nYour location information\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n4/36",
+          "similarity": 0.7940547466278076
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1212
+    },
+    {
+      "id": "G02",
+      "question": "How can a Google Account user export a copy of their information?",
+      "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+      "type": "answerable",
+      "expected_topic": "A user can export a copy of account content to back it up or use it with a service outside Google.",
+      "found": true,
+      "answer": "You can export a copy of your information or delete it from your Google Account at any time. You can export a copy of content in your Google Account if you want to back it up or use it with a service outside of Google.",
+      "reason": null,
+      "top_score": 0.5990744233131409,
+      "sources": [
+        {
+          "page_number": 17,
+          "quote": "You can export a copy of your information or\ndelete it from your Google Account at any time",
+          "full_chunk": "EXPORTING & DELETING YOUR INFORMATION\nYou can export a copy of your information or\ndelete it from your Google Account at any time\nYou can export a copy of content in your Google Account if you want to back it up or use\nit with a service outside of Google.\nExport your data\nTo delete your information, you can:\nDelete your content from specific Google services\nSearch for and then delete specific items from your account using My Activity\nDelete specific Google products, including your information associated with those\nproducts\nDelete your entire Google Account\nDelete your information\nRETAINING YOUR INFORMATION\nWe retain the data that we collect for different periods of time depending on what it is,\nhow we use it and how you configure your settings:\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n17/36",
+          "similarity": 0.5990744233131409
+        },
+        {
+          "page_number": 17,
+          "quote": "You can export a copy of content in your Google Account if you want to back it up or use\nit with a service outside of Google.",
+          "full_chunk": "EXPORTING & DELETING YOUR INFORMATION\nYou can export a copy of your information or\ndelete it from your Google Account at any time\nYou can export a copy of content in your Google Account if you want to back it up or use\nit with a service outside of Google.\nExport your data\nTo delete your information, you can:\nDelete your content from specific Google services\nSearch for and then delete specific items from your account using My Activity\nDelete specific Google products, including your information associated with those\nproducts\nDelete your entire Google Account\nDelete your information\nRETAINING YOUR INFORMATION\nWe retain the data that we collect for different periods of time depending on what it is,\nhow we use it and how you configure your settings:\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n17/36",
+          "similarity": 0.5990744233131409
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1352
+    },
+    {
+      "id": "G03",
+      "question": "What does the policy say about how long Google keeps different categories of data?",
+      "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+      "type": "answerable",
+      "expected_topic": "Some information stays until the user removes it; other data is deleted or anonymised automatically after a set period, while some is retained longer for legitimate purposes.",
+      "found": true,
+      "answer": "The policy states that personal info or content you create or upload, as well as activity information saved in your account, are kept until you remove them, choose to have them removed, or choose to get them deleted automatically after a set period of time. Other data, such as advertising data in server logs, is deleted or anonymised automatically after a set period of time. Information about how often you use services is kept until you delete your Google Account. Additionally, some data is retained for longer periods when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+      "reason": null,
+      "top_score": 0.5493791103363037,
+      "sources": [
+        {
+          "page_number": 18,
+          "quote": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        },
+        {
+          "page_number": 18,
+          "quote": "You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        },
+        {
+          "page_number": 18,
+          "quote": "We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        },
+        {
+          "page_number": 18,
+          "quote": "Other data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        },
+        {
+          "page_number": 18,
+          "quote": "We keep some data until you delete your Google Account, such as information\nabout how often you use our services.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        },
+        {
+          "page_number": 18,
+          "quote": "And some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.",
+          "full_chunk": "Some data you can delete whenever you like, such as your personal info or the\ncontent that you create or upload, like photos and documents. You can also delete\nactivity information saved in your account, or choose to get it deleted automatically\nafter a set period of time. We’ll keep this data in your Google Account until you\nremove it or choose to have it removed.\nOther data is deleted or anonymised automatically after a set period of time, such\nas advertising data in server logs.\nWe keep some data until you delete your Google Account, such as information\nabout how often you use our services.\nAnd some data we retain for longer periods of time when necessary for legitimate\nbusiness or legal purposes, such as security, fraud and abuse prevention, or\nfinancial record-keeping.\nWhen you delete data, we follow a deletion process to make sure that your data is safely\nand completely removed from our servers or retained only in anonymised form. We try to\nensure that our services protect information from accidental or malicious deletion.\nBecause of this, there may be delays between when you delete something and when\ncopies are deleted from our active and backup systems.\nYou can read more about Google’s data retention periods, including how long it takes for\nus to delete your information.\nCOMPLIANCE & COOPERATION WITH REGULATORS\nWe regularly review this Privacy Policy and make sure that we process your information\nin ways that comply with it.\nData transfers\n11/12/2026, 14:34\nPrivacy Policy – Privacy & Terms – Google\nhttps://policies.google.com/privacy\n18/36",
+          "similarity": 0.5493791103363037
+        }
+      ],
+      "passed": true,
+      "latency_ms": 1869
+    },
+    {
+      "id": "U01",
+      "question": "What was the Licensor's annual revenue in 2025?",
+      "filename": "apache.org_licenses_LICENSE-2.0.txt.pdf",
+      "type": "unanswerable",
+      "expected_topic": "The license does not identify a revenue figure or annual financial results for the Licensor.",
+      "found": false,
+      "answer": "Not found in document",
+      "reason": "No passage matched closely enough, so the app declines instead of guessing.",
+      "top_score": 0.1953408569097519,
+      "sources": [],
+      "passed": true,
+      "latency_ms": 22
+    },
+    {
+      "id": "U02",
+      "question": "What is Kevin Kinyon's annual salary?",
+      "filename": "employee-handbook.pdf",
+      "type": "unanswerable",
+      "expected_topic": "The handbook identifies Kevin Kinyon as President but gives no personal salary amount.",
+      "found": false,
+      "answer": "Not found in document",
+      "reason": "The retrieved passages did not provide directly verifiable support.",
+      "top_score": 0.45404255390167236,
+      "sources": [],
+      "passed": true,
+      "latency_ms": 3980
+    },
+    {
+      "id": "U03",
+      "question": "What is the office Wi-Fi password?",
+      "filename": "employee-handbook.pdf",
+      "type": "unanswerable",
+      "expected_topic": "The handbook contains no Wi-Fi credentials.",
+      "found": false,
+      "answer": "Not found in document",
+      "reason": "The retrieved passages did not provide directly verifiable support.",
+      "top_score": 0.3638281226158142,
+      "sources": [],
+      "passed": true,
+      "latency_ms": 1235
+    },
+    {
+      "id": "U04",
+      "question": "What is the Google CEO's annual salary?",
+      "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+      "type": "unanswerable",
+      "expected_topic": "The privacy policy does not discuss CEO compensation.",
+      "found": false,
+      "answer": "Not found in document",
+      "reason": "No passage matched closely enough, so the app declines instead of guessing.",
+      "top_score": 0.2883186638355255,
+      "sources": [],
+      "passed": true,
+      "latency_ms": 21
+    },
+    {
+      "id": "U05",
+      "question": "What is the monthly parking reimbursement?",
+      "filename": "Privacy Policy – Privacy & Terms – Google.pdf",
+      "type": "unanswerable",
+      "expected_topic": "The Google privacy policy does not provide a parking reimbursement amount.",
+      "found": false,
+      "answer": "Not found in document",
+      "reason": "No passage matched closely enough, so the app declines instead of guessing.",
+      "top_score": 0.13902398943901062,
+      "sources": [],
+      "passed": true,
+      "latency_ms": 21
+    }
+  ]
+}

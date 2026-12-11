@@ -1,0 +1,27 @@
+# Secrets: keep real environment files out of source control; retain templates.
+.env
+backend/.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python environments and generated files.
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies and generated assets.
+frontend/node_modules/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local indexes, runtime logs, and test caches.
+backend/storage/
+*.log
+.pytest_cache/
